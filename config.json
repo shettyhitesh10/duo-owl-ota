@@ -1,0 +1,31 @@
+{
+  "enableMilestones": true,
+  "dayStartHour": 7,
+  "eveStartHour": 18,
+  "urgStartHour": 21,
+  "pulseMinDim": 20,
+  "pulseMaxDim": 100,
+  "pulsePeriodMs": 2400,
+  "colors": {
+    "midnight":  { "r": 18,  "g": 55,  "b": 170, "c": 0, "w": 0,  "dimming": 25,  "pulse": false },
+    "daytime":   { "r": 255, "g": 120, "b": 0,   "c": 0, "w": 0,  "dimming": 85,  "pulse": false },
+    "evening":   { "r": 165, "g": 60,  "b": 235, "c": 0, "w": 0,  "dimming": 90,  "pulse": false },
+    "urgent":    { "r": 255, "g": 20,  "b": 20,  "c": 0, "w": 0,  "dimming": 100, "pulse": true  },
+    "done":      { "r": 88,  "g": 204, "b": 2,   "c": 0, "w": 0,  "dimming": 85,  "pulse": false },
+    "milestone": { "r": 255, "g": 195, "b": 0,   "c": 0, "w": 25, "dimming": 95,  "pulse": false },
+    "freeze":    { "r": 28,  "g": 176, "b": 246, "c": 0, "w": 0,  "dimming": 75,  "pulse": false },
+    "lost":      { "r": 110, "g": 118, "b": 129, "c": 0, "w": 0,  "dimming": 35,  "pulse": false }
+  },
+  "override": {
+    "enabled": false,
+    "r": 255,
+    "g": 105,
+    "b": 180,
+    "dimming": 85,
+    "label": "Special Day"
+  },
+  "ota": {
+    "version": "1.1.0",
+    "url": ""
+  }
+}
