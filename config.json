@@ -7,14 +7,14 @@
   "pulseMaxDim": 100,
   "pulsePeriodMs": 2400,
   "colors": {
-    "midnight":  { "r": 18,  "g": 55,  "b": 170, "c": 0, "w": 0,  "dimming": 25,  "pulse": false },
-    "daytime":   { "r": 255, "g": 120, "b": 0,   "c": 0, "w": 0,  "dimming": 85,  "pulse": false },
-    "evening":   { "r": 165, "g": 60,  "b": 235, "c": 0, "w": 0,  "dimming": 90,  "pulse": false },
-    "urgent":    { "r": 255, "g": 20,  "b": 20,  "c": 0, "w": 0,  "dimming": 100, "pulse": true  },
-    "done":      { "r": 88,  "g": 204, "b": 2,   "c": 0, "w": 0,  "dimming": 85,  "pulse": false },
-    "milestone": { "r": 255, "g": 195, "b": 0,   "c": 0, "w": 25, "dimming": 95,  "pulse": false },
-    "freeze":    { "r": 28,  "g": 176, "b": 246, "c": 0, "w": 0,  "dimming": 75,  "pulse": false },
-    "lost":      { "r": 110, "g": 118, "b": 129, "c": 0, "w": 0,  "dimming": 35,  "pulse": false }
+    "midnight":  { "r": 8,   "g": 18,  "b": 140, "c": 0,   "w": 0,  "dimming": 18,  "pulse": false },
+    "daytime":   { "r": 255, "g": 95,  "b": 0,   "c": 0,   "w": 0,  "dimming": 85,  "pulse": false },
+    "evening":   { "r": 145, "g": 15,  "b": 240, "c": 0,   "w": 0,  "dimming": 85,  "pulse": false },
+    "urgent":    { "r": 255, "g": 0,   "b": 0,   "c": 0,   "w": 0,  "dimming": 100, "pulse": true  },
+    "done":      { "r": 69,  "g": 255, "b": 2,   "c": 0,   "w": 0,  "dimming": 90,  "pulse": false },
+    "milestone": { "r": 255, "g": 175, "b": 0,   "c": 0,   "w": 15, "dimming": 95,  "pulse": false },
+    "freeze":    { "r": 0,   "g": 64,  "b": 255, "c": 90,  "w": 0,  "dimming": 80,  "pulse": false },
+    "lost":      { "r": 0,   "g": 0,   "b": 1,   "c": 255, "w": 0,  "dimming": 10,  "pulse": false }
   },
   "override": {
     "enabled": false,
@@ -25,7 +25,7 @@
     "label": "Special Day"
   },
   "ota": {
-    "version": "1.1.9",
+    "version": "1.1.10",
     "url": "https://raw.githubusercontent.com/shettyhitesh10/duo-owl-ota/main/firmware.bin"
   }
 }
