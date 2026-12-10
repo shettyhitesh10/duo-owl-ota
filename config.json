@@ -25,7 +25,7 @@
     "label": "Special Day"
   },
   "ota": {
-    "version": "1.1.3",
+    "version": "1.1.4",
     "url": "https://raw.githubusercontent.com/shettyhitesh10/duo-owl-ota/main/firmware.bin"
   }
 }
