@@ -3,9 +3,9 @@
   "dayStartHour": 7,
   "eveStartHour": 18,
   "urgStartHour": 21,
-  "pulseMinDim": 20,
+  "pulseMinDim": 15,
   "pulseMaxDim": 100,
-  "pulsePeriodMs": 2400,
+  "pulsePeriodMs": 2600,
   "colors": {
     "midnight":  { "r": 8,   "g": 18,  "b": 140, "c": 0,   "w": 0,  "dimming": 18,  "pulse": false },
     "daytime":   { "r": 255, "g": 95,  "b": 0,   "c": 0,   "w": 0,  "dimming": 85,  "pulse": false },
@@ -25,7 +25,7 @@
     "label": "Special Day"
   },
   "ota": {
-    "version": "1.1.11",
+    "version": "1.1.12",
     "url": "https://raw.githubusercontent.com/shettyhitesh10/duo-owl-ota/main/firmware.bin"
   }
 }
