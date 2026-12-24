@@ -26,6 +26,6 @@
   },
   "ota": {
     "version": "1.2.0",
-    "url": ""
+    "url": "https://raw.githubusercontent.com/shettyhitesh10/duo-owl-ota/main/firmware.bin"
   }
 }
